@@ -22,41 +22,52 @@ Proje sonuç raporu (Word): [docs/Proje_Sonuc_Raporu.docx](docs/Proje_Sonuc_Rapo
 Afyon Kocatepe Üniversitesi, Mühendislik Fakültesi, Bilgisayar Mühendisliği Bölümü · Doğal Dil İşleme dersi · Eylül–Aralık 2026  
 Danışman: Dr. Öğr. Üyesi Özkan Aslan
 
-İş, projenin üç ana bileşenine göre üç iş paketine bölündü. Her üye kendi paketinin kodundan, testlerinden ve rapordaki ilgili bölümden sorumludur.
+Proje üç kişilik bir ekiple yürütüldü. İş, sistemin üç ana bileşenine göre üç pakete bölündü; her üye kendi paketinin kodundan ve testlerinden sorumludur, diğer paketlere de destek verdi.
 
-| İş paketi | Sorumlu | Rapordaki bölümler |
-|---|---|---|
-| İP1. Veri, ön işleme ve Türkçe dil işleme | Defne Günce Taşdemir | 3.1–3.4, 3.6, 4.1, 4.5, 4.7, 5.1, 5.3 |
-| İP2. Modeller, BERT ve açıklanabilirlik (XAI) | Asya İrem Karademir | 3.5, 3.7, 3.8, 3.9.5, 3.9.7, 4.2–4.4, 5.2, 5.4 |
-| İP3. Emsal arama, sunucu ve web arayüzü | İrem Erguvan | 3.9.1–3.9.4, 3.9.6, 3.10, 4.6 |
-| Ortak | Tüm ekip | 1, 2, 6, Ekler |
+| Üye | İş paketi |
+|---|---|
+| Defne Günce Taşdemir | Veri, ön işleme ve Türkçe dil işleme |
+| Asya İrem Karademir | Modeller, BERT ve açıklanabilirlik (XAI) |
+| İrem Erguvan | Emsal arama, sunucu ve web arayüzü |
 
-**İP1. Veri, ön işleme ve Türkçe dil işleme** (Defne Günce Taşdemir)
-- Metin temizleme, hüküm etiketinin çıkarılması, olgu/gerekçe ayrımı ve sızıntı temizliği
-- Arşiv verisinin etiketlenmesi ve tabakalı bölme; site kararlarının eklenmesi ve 2025–2026 gelecek kümesinin üretilmesi; HTTP Range ile örneklem indirme
-- Hukuk metinleri için cümle bölücü; Zeyrek ile kök bulma
-- NPMI + dinamik programlama ile söz öbeği bölücü; PMI + Cochran–Mantel–Haenszel ile kalıp ifade analizi
-- Model karşılaştırma ve hata analizi (bootstrap, McNemar, sadakat testi); veri testleri
-- Dosyalar: `onisleme.py`, `veri_hazirla.py`, `veri_birlestir.py`, `veri_indir.py`, `cumle.py`, `kok_bul.py`, `soz_obegi.py`, `kalip_ifadeler.py`, `karsilastir.py`, `analiz.py`, `ortak.py`
+### Defne Günce Taşdemir · Veri, ön işleme ve Türkçe dil işleme
 
-**İP2. Modeller, BERT ve açıklanabilirlik (XAI)** (Asya İrem Karademir)
-- TF-IDF + LR ve başlangıç modelleri; söz öbeği modeli
-- Ana model (hukuki öbekler + daire + yerel mahkeme) ve Platt kalibrasyonu
-- BERTurk / BERTurk-Legal ince ayarı (Colab, 3 tohum)
-- SHAP/LIME açıklamaları ve cümle düzeyi etki
-- Kök kullanmanın başarıya etkisi, sızıntı ve daire etkisi deneyleri
-- BERT cümle vektörleriyle anlamsal emsal araması ve değerlendirmesi; ortak değerlendirme ölçütleri ve model testleri
-- Dosyalar: `egit_tfidf.py`, `obek.py`, `egit_obek.py`, `hukuki.py`, `egit_hukuki.py`, `egit_bert.py`, `egit_hepsi.py`, `aciklama.py`, `bicimbilim.py`, `sizinti_deneyi.py`, `daire_etkisi.py`, `emsal_bert.py`, `emsal_degerlendir.py`, `degerlendir.py`, `cumle_analizi.py`, `colab_paketle.py`
+Modellerin üzerinde çalıştığı verinin hazırlanması ve Türkçe hukuk metinlerine özgü dil işleme araçları.
 
-**İP3. Emsal arama, sunucu ve web arayüzü** (İrem Erguvan)
-- 87 bin kararlık emsal havuzu (SQLite); karardan kurallarla bilgi çıkarma (sonuç, kanun maddesi, gerekçe türü)
-- Sorgu genişletme sözlüğü; LSA + TF-IDF ile iki aşamalı emsal araması, filtreler ve karşılaştırma özeti; BERT paketinin hazırlanması
-- Web sunucusu ve tahmin/açıklama API'si
-- "Karar incele" ve "Emsal araştırma" arayüzleri; .udf/.docx/.pdf dosya okuma; kütüphanesiz Word çıktısı
-- Sayfa tasarımı, kurulum ve başlatma betikleri
-- Dosyalar: `emsal.py`, `emsal_cikar.py`, `emsal_havuz.py`, `emsal_terim.py`, `emsal_bert_hazirla.py`, `sunucu.py`, `dosya.py`, `word.py`, `web/uygulama.js`, `web/emsal.js`, `index.html`, `stil.css`, `Baslat.bat`, `BERT_Vektorle.bat`, `README.md`
+- **Veri toplama ve kümeler:** Arşivden HTTP Range ile örneklem indirme, Yargıtay Karar Arama sitesinden kararların eklenmesi, kararların etiketlenmesi ve daire/yıl dengesini koruyan tabakalı bölme. Modelin hiç görmediği 2025–2026 "gelecek" kümesinin ayrılması.
+- **Ön işleme:** Metin temizleme, onama/bozma etiketinin karar metninden çıkarılması, olay anlatımı ile gerekçenin ayrılması ve sonucun metne sızdığı ifadelerin temizlenmesi.
+- **Türkçe dil işleme:** Hukuk metinlerindeki kısaltma ve madde numaralarını doğru işleyen cümle bölücü, Zeyrek ile kök bulma, NPMI ve dinamik programlamayla metni söz öbeklerine ayıran öbek bölücü.
+- **Kalıp ifade analizi:** PMI ile kalıp ifadelerin bulunması ve Cochran–Mantel–Haenszel testiyle aynı daire içinde onama ile bozmayı gerçekten ayıran kalıpların seçilmesi.
+- **Değerlendirme:** Modellerin bootstrap güven aralıkları ve McNemar testiyle karşılaştırılması, açıklamaların sadakat testi ve hata analizi.
+- **Dosyalar:** `onisleme.py` · `veri_hazirla.py` · `veri_birlestir.py` · `veri_indir.py` · `cumle.py` · `kok_bul.py` · `soz_obegi.py` · `kalip_ifadeler.py` · `karsilastir.py` · `analiz.py` · `ortak.py` ve veri testleri
 
-**Ortak** (Tüm ekip): Literatür taraması, rapor bölümlerinin birleştirilmesi, entegrasyon testleri, sunum hazırlığı
+### Asya İrem Karademir · Modeller, BERT ve açıklanabilirlik (XAI)
+
+Tahmin modellerinin eğitilmesi, olasılıkların güvenilir hâle getirilmesi ve tahminlerin açıklanması.
+
+- **Temel modeller:** TF-IDF + lojistik regresyon, söz öbeği modeli ve karşılaştırma için çoğunluk sınıfı gibi başlangıç modelleri.
+- **Ana model:** Hukuki söz öbeklerini, dosyayı inceleyecek daireyi ve yerel mahkeme türünü birlikte kullanan arayüz modeli; Platt kalibrasyonu ve karar eşiğinin seçilmesi.
+- **BERT modelleri:** BERTurk ve BERTurk-Legal'in Colab'da üç farklı tohumla ince ayarı.
+- **Açıklanabilirlik:** SHAP ve LIME ile her söz öbeğinin tahmine katkısı, cümle çıkarılınca olasılığın nasıl değiştiğini gösteren cümle düzeyi etki.
+- **Deneyler:** Kök kullanmanın başarıya etkisi, sızıntı deneyi ve daire etkisi deneyi.
+- **Anlamsal emsal arama:** BERT cümle vektörleriyle emsal araması ve arama yöntemlerinin karşılaştırmalı değerlendirmesi; ortak değerlendirme ölçütleri.
+- **Dosyalar:** `egit_tfidf.py` · `obek.py` · `egit_obek.py` · `hukuki.py` · `egit_hukuki.py` · `egit_bert.py` · `egit_hepsi.py` · `aciklama.py` · `bicimbilim.py` · `sizinti_deneyi.py` · `daire_etkisi.py` · `emsal_bert.py` · `emsal_degerlendir.py` · `degerlendir.py` · `cumle_analizi.py` · `colab_paketle.py` ve model testleri
+
+### İrem Erguvan · Emsal arama, sunucu ve web arayüzü
+
+Emsal araştırma modülü ve kullanıcının gördüğü uygulamanın tamamı.
+
+- **Emsal havuzu:** 87.401 kararlık SQLite havuzu ve her karardan kurallarla sonuç, kanun maddesi ve bozma gerekçesi türünün çıkarılması.
+- **Emsal arama:** Gündelik dili hukuk terimlerine çeviren sorgu genişletme sözlüğü, LSA + TF-IDF ile iki aşamalı arama, filtreler ve sonuçların karşılaştırma özeti; BERT vektör paketinin hazırlanması.
+- **Sunucu:** FastAPI ile tahmin, açıklama, emsal arama ve dosya okuma uç noktaları.
+- **Arayüz:** "Karar incele" ve "Emsal araştırma" sekmeleri, metin renklendirme, karar kartları ve karşılaştırma ekranı.
+- **Dosya işlemleri:** UYAP (.udf), Word (.docx) ve PDF okuma; harici kütüphane kullanmadan Word çıktısı üretme.
+- **Kurulum:** Sayfa tasarımı, `Baslat.bat` ile tek tıkla kurulum ve başlatma.
+- **Dosyalar:** `emsal.py` · `emsal_cikar.py` · `emsal_havuz.py` · `emsal_terim.py` · `emsal_bert_hazirla.py` · `sunucu.py` · `dosya.py` · `word.py` · `web/` (`index.html`, `stil.css`, `uygulama.js`, `emsal.js`) · `Baslat.bat` · `BERT_Vektorle.bat`
+
+### Ortak çalışmalar
+
+Literatür taraması, rapor bölümlerinin birleştirilmesi, entegrasyon testleri ve sunum hazırlığı tüm ekip tarafından yapıldı.
 
 > Not: Karar metinleri (`data/`) ve eğitilmiş modeller (`models/`) boyut ve paylaşım nedeniyle depoya eklenmemiştir.
 
