@@ -1,0 +1,1256 @@
+{
+ "olgu": {
+  "kelime": {
+   "dogrulama": {
+    "makro_f1": 0.7552136752136751
+   },
+   "test": {
+    "makro_f1": 0.7490018517923851
+   },
+   "gelecek": {
+    "makro_f1": 0.6533192275252304
+   }
+  },
+  "obek": {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "C": 1,
+   "obek_sayisi": 11701,
+   "oznitelik": 21977,
+   "kelime_kapsami": 0.4885583574117853,
+   "dogrulama": {
+    "makro_f1": 0.7417127377266696
+   },
+   "test": {
+    "makro_f1": 0.7472655019763406,
+    "kelimeden_fark_ga": [
+     -0.016763682042179782,
+     0.013602712564873084
+    ]
+   },
+   "gelecek": {
+    "makro_f1": 0.6289957891172537,
+    "kelimeden_fark_ga": [
+     -0.04225902166618012,
+     -0.007910543410864597
+    ]
+   }
+  },
+  "yalniz_obek": {
+   "en_az_karar": 20,
+   "en_az_pmi": 2.0,
+   "C": 0.3,
+   "obek_sayisi": 12286,
+   "oznitelik": 8069,
+   "kelime_kapsami": 0.5014775413711584,
+   "dogrulama": {
+    "makro_f1": 0.7367465669144067
+   },
+   "test": {
+    "makro_f1": 0.7268882896062838,
+    "kelimeden_fark_ga": [
+     -0.03921226617925701,
+     -0.0035491483550282336
+    ]
+   },
+   "gelecek": {
+    "makro_f1": 0.6120429237262566,
+    "kelimeden_fark_ga": [
+     -0.06045747576956221,
+     -0.022596372101285216
+    ]
+   }
+  },
+  "en_etkili": {
+   "BOZMA": [
+    [
+     "iş mahkemesi",
+     3.118029761016895
+    ],
+    [
+     "dava türü",
+     2.392906386183163
+    ],
+    [
+     "davanın reddini dilemiştir",
+     2.216051370878439
+    ],
+    [
+     "sayılı kanun",
+     1.6306289250513446
+    ],
+    [
+     "davanın kabulüne karar verilmiştir",
+     1.5733407102604031
+    ],
+    [
+     "icrai davranışla görevi kötüye kullanma",
+     1.4596212607769778
+    ],
+    [
+     "kıdem tazminatı",
+     1.3939764557043006
+    ],
+    [
+     "belirtilen kararı",
+     1.3898028545323018
+    ],
+    [
+     "asliye hukuk mahkemesi",
+     1.383743531583811
+    ],
+    [
+     "fazla çalışma",
+     1.36698820974959
+    ],
+    [
+     "karar sayılı kararı ile sanık",
+     1.3146882818942125
+    ],
+    [
+     "taraf vekillerince temyiz edilmiştir",
+     1.2669191163886289
+    ],
+    [
+     "fazla mesai",
+     1.2656842064341787
+    ],
+    [
+     "asliye hukuk mahkemesi davacı vekili",
+     1.2353804958273524
+    ],
+    [
+     "asliye hukuk",
+     1.2155827415485774
+    ]
+   ],
+   "ONAMA": [
+    [
+     "ceza dairesinin",
+     -2.1821828542800374
+    ],
+    [
+     "hukuk dairesi",
+     -1.8849211534992438
+    ],
+    [
+     "hukuk dairesince",
+     -1.7219708061375298
+    ],
+    [
+     "bölge adliye mahkemesi",
+     -1.7048194913577244
+    ],
+    [
+     "parsel sayılı",
+     -1.5134815603018956
+    ],
+    [
+     "davacı idare vekilince temyiz edilmiştir",
+     -1.5126257906521117
+    ],
+    [
+     "ilişkin olarak verilen karara karşı",
+     -1.4454726769254878
+    ],
+    [
+     "ilk derece mahkemesince",
+     -1.4431917240422234
+    ],
+    [
+     "incelendikten sonra işin gereği görüşülüp",
+     -1.421648702090201
+    ],
+    [
+     "ilk derece mahkemesince davanın kabulüne",
+     -1.4206578060180601
+    ],
+    [
+     "karar verilmiş",
+     -1.395701830281091
+    ],
+    [
+     "dava dosyası için tetkik hakimi",
+     -1.3858170809659751
+    ],
+    [
+     "tarafından düzenlenen rapor dinlendikten",
+     -1.3833674974272279
+    ],
+    [
+     "duruşma tutanakları ve tüm belgeler",
+     -1.3407114890601652
+    ],
+    [
+     "davalı idare vekilince temyiz edilmiştir",
+     -1.3146523597702224
+    ]
+   ]
+  },
+  "izgara": {
+   "obek": [
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7295147483091864
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.7400215169445938
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.7404009074983486
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7292357310958104
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.7309873532580956
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7355068063287048
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7343003541767417
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7283633987349942
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.7274536287579585
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7406054703030912
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.738411109918664
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.7376052249637155
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7323475660408706
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.7374147383177239
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.7352948548353408
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7280623964178757
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.728738592595878
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7404403866809881
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7358755758168083
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7319786096256684
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.7296262741992221
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7417127377266696
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.7362938771599221
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.732690751054205
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7312156522393016
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.740337026806652
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.7398404834182943
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7338533423162347
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.7323911878367324
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7372073100070029
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7357544390476949
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7319786096256684
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.7272530607765986
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7366233335439438
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.7364563518930479
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.7332765340342609
+    }
+   ],
+   "yalniz_obek": [
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7248060501695397
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.7306818827002781
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.7320291036199658
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7188841751380773
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.7258625856308045
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7279308940651348
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7285507638016818
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7200382720275866
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.729354470834478
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7326998805362595
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.7365825083660886
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.7272208580095334
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7367465669144067
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.7305782046751148
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.736576719945097
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7075682522266684
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.7351829421758007
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7278243569702998
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7286367866468144
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7139620696805051
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.7284494981001531
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7280808448148757
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.72954115416287
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.7117073523039145
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.7171616123410618
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.7258088409108818
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.7184327184327184
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.7144255645341595
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.7192057659694743
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.7253283457203328
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.7199590744280262
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.7131526183558797
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.7189118071471012
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.7252257770484389
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.7155455124402588
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.7099912316468988
+    }
+   ]
+  }
+ },
+ "gerekce": {
+  "kelime": {
+   "dogrulama": {
+    "makro_f1": 0.9312349256899781
+   },
+   "test": {
+    "makro_f1": 0.9356041571493833
+   },
+   "gelecek": {
+    "makro_f1": 0.8557399175439064
+   }
+  },
+  "obek": {
+   "en_az_karar": 20,
+   "en_az_pmi": 2.0,
+   "C": 10,
+   "obek_sayisi": 25006,
+   "oznitelik": 36275,
+   "kelime_kapsami": 0.499968612753452,
+   "dogrulama": {
+    "makro_f1": 0.9217808325931354
+   },
+   "test": {
+    "makro_f1": 0.9223656310952402,
+    "kelimeden_fark_ga": [
+     -0.022065510229896286,
+     -0.004551028832326321
+    ]
+   },
+   "gelecek": {
+    "makro_f1": 0.8341592928054229,
+    "kelimeden_fark_ga": [
+     -0.03190151100501265,
+     -0.011255392535556647
+    ]
+   }
+  },
+  "yalniz_obek": {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "C": 10,
+   "obek_sayisi": 24509,
+   "oznitelik": 14349,
+   "kelime_kapsami": 0.49589524564589144,
+   "dogrulama": {
+    "makro_f1": 0.9319101759222834
+   },
+   "test": {
+    "makro_f1": 0.9231902100495325,
+    "kelimeden_fark_ga": [
+     -0.023445243240458803,
+     -0.001555937629950144
+    ]
+   },
+   "gelecek": {
+    "makro_f1": 0.8436964110730034,
+    "kelimeden_fark_ga": [
+     -0.02214043181383878,
+     -0.0017754187588256678
+    ]
+   }
+  },
+  "en_etkili": {
+   "BOZMA": [
+    [
+     "inci maddesi gereği",
+     9.816434037441235
+    ],
+    [
+     "tebliğname ye aykırı",
+     9.284720436108746
+    ],
+    [
+     "somut olayda",
+     7.0960104137587745
+    ],
+    [
+     "sayılı kanun un",
+     5.25261432318606
+    ],
+    [
+     "hal böyle olunca",
+     4.6733813945018605
+    ],
+    [
+     "durumda mahkemece",
+     4.002376860214233
+    ],
+    [
+     "karar verilmesi gerekirken",
+     3.931939417831718
+    ],
+    [
+     "numaralı bentte açıklanan nedenlerle",
+     3.3176250174496347
+    ],
+    [
+     "başkaca yönleri incelenmeyen",
+     3.2150438781574033
+    ],
+    [
+     "karar sayılı kararının",
+     3.21085641766601
+    ],
+    [
+     "açıklanan sebeplerle",
+     3.1269626375671518
+    ],
+    [
+     "iş mahkemesi",
+     2.9050774220530107
+    ],
+    [
+     "maddeleri uyarınca",
+     2.8792372944568916
+    ],
+    [
+     "sürecini yansıtan tutanaklar",
+     2.852655012465295
+    ],
+    [
+     "gerekçe vicdani kanının oluştuğu duruşma",
+     2.852655012465295
+    ]
+   ],
+   "ONAMA": [
+    [
+     "tebliğname ye uygun",
+     -10.254464815956661
+    ],
+    [
+     "dosya içeriğine",
+     -9.546138591550802
+    ],
+    [
+     "dosyadaki yazılara kararın dayandığı delillerle",
+     -8.443969708909941
+    ],
+    [
+     "dosyadaki yazılara",
+     -8.149328887628808
+    ],
+    [
+     "savunmaların toplanan tüm delillerle birlikte",
+     -8.142178705032764
+    ],
+    [
+     "gerekçeli kararda gösterilip tartışıldığı",
+     -7.359317036534732
+    ],
+    [
+     "ceza dairesinin",
+     -7.18587821402223
+    ],
+    [
+     "dosya içerisindeki bilgi ve belgelere",
+     -7.118247521804766
+    ],
+    [
+     "bilgilerle uyumlu olarak kesin verilere",
+     -6.980576979798163
+    ],
+    [
+     "bölge adliye mahkemesi",
+     -6.973477176460417
+    ],
+    [
+     "gerektirici sebeplere",
+     -6.808619269702015
+    ],
+    [
+     "vicdanî kanının dosya içindeki belge",
+     -6.572851987795913
+    ],
+    [
+     "mahkeme kararının gerekçesinde dayanılan delillerin",
+     -5.988336748187306
+    ],
+    [
+     "eyleme uyan suç vasfı",
+     -5.752761336210676
+    ],
+    [
+     "yaptırımların doğru biçimde belirlendiği anlaşıldığından",
+     -5.696473626071317
+    ]
+   ]
+  },
+  "izgara": {
+   "obek": [
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8648315476958823
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.8943091472225282
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9070864824117337
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.9160456511543071
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8641442697722725
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.8948704926358557
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9102779506621619
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9178877989526337
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8637547642137073
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.8956737976745165
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.9102240828564351
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.9198831563122658
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8589394046502064
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.8951704721129957
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9103846192888249
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.9217808325931354
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8614551083591331
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.8938083266035026
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9102779506621619
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9211965471923926
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8620662071593581
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.8926860679414692
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.9102779506621619
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.9173070718329276
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8593010845736703
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.8952876178095548
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9080362185501649
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.9142585516573121
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8599817761267261
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.8959668592130032
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9099670513377092
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9140518317453659
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8625627572119476
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.8965883927435976
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.9086622259947774
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.9127926357086079
+    }
+   ],
+   "yalniz_obek": [
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8776247397887278
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.9016816229134308
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9184718249558199
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.922835807809212
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8776247397887278
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.9055883133936918
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9158629233544062
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9235122512607146
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8767998277911012
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.9082442473657955
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.920359726922628
+    },
+    {
+     "en_az_karar": 10,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.9260398193685211
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8811104152442957
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.9075676226063796
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9222955815134586
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.9293333809892059
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8811753927830535
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.9075676226063796
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9228811359026369
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9319101759222834
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8817924528301886
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.9107468757342323
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.9236457322717265
+    },
+    {
+     "en_az_karar": 20,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.9306420220819984
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 0.3,
+     "dogrulama": 0.8944450317698374
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 1,
+     "dogrulama": 0.9153788094283757
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 3,
+     "dogrulama": 0.9210353299562299
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 2.0,
+     "C": 10,
+     "dogrulama": 0.9215740365111562
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 0.3,
+     "dogrulama": 0.8950648953793203
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 1,
+     "dogrulama": 0.9142200206531561
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 3,
+     "dogrulama": 0.9198676329584714
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 3.0,
+     "C": 10,
+     "dogrulama": 0.9184249276407335
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 0.3,
+     "dogrulama": 0.8937129891864057
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 1,
+     "dogrulama": 0.9147992418201967
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 3,
+     "dogrulama": 0.9205862673097064
+    },
+    {
+     "en_az_karar": 50,
+     "en_az_pmi": 4.0,
+     "C": 10,
+     "dogrulama": 0.917023458858484
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+tfidf {'once': 0.9356041571493833, 'sonra': 0.927348849114211, 'maddesiz_kararlar': 0.9339731449703879, 'maddesiz_n': 1483}
+berturk {'once': 0.9788932379096313, 'sonra': 0.9678514485154421, 'maddesiz_kararlar': 0.9777103929238389, 'maddesiz_n': 1483}
+{'madde_kalan': {'onama': 1, 'bozma': 127}, 'degisen': 1083, 'tfidf': {'once': 0.9356041571493833, 'sonra': 0.927348849114211, 'maddesiz_kararlar': 0.9339731449703879, 'maddesiz_n': 1483}, 'berturk': {'once': 0.9788932379096313, 'sonra': 0.9678514485154421, 'maddesiz_kararlar': 0.9777103929238389, 'maddesiz_n': 1483}}

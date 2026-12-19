@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Büyük dosyalar
+models/
+
+# Karar metni içerenler: herkese açık paylaşılmaz (emsal havuzu, araştırma kayıtları ve Colab paketleri dahil)
+data/
+results/analiz.json
+colab/*.zip
+colab/emsal_yerel/
+colab/emsal_cikti/
+yedek_*/
+
+# Office geçici dosyaları
+~$*
+*.tmp

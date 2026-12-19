@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yargıtay Hüküm Tahmini</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='8' height='16' fill='%230b76a8'/%3E%3Crect x='8' width='8' height='16' fill='%23D1495B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <h1>Yargıtay Hüküm Tahmini</h1>
+  <nav role="tablist" aria-label="Bölümler">
+    <button role="tab" data-sayfa="incele" aria-selected="true">Karar incele</button>
+    <button role="tab" data-sayfa="emsal" aria-selected="false">Emsal araştırma</button>
+    <button role="tab" data-sayfa="sonuc" aria-selected="false">Model sonuçları</button>
+    <button role="tab" data-sayfa="hata" aria-selected="false">Hata analizi</button>
+    <button role="tab" data-sayfa="dil" aria-selected="false">Dil incelemesi</button>
+    <button role="tab" data-sayfa="yontem" aria-selected="false">Veri ve yöntem</button>
+  </nav>
+</header>
+
+<main id="incele" class="sayfa incele">
+  <section class="kagit" aria-label="Karar metni">
+    <div class="kagit-ust">
+      <p id="kunye" class="kunye">Metni yapıştırın veya test kümesinden bir karar açın.</p>
+      <div class="araclar">
+        <span id="sayac" class="not" aria-live="off"></span>
+        <button id="geri" class="baglanti" hidden>Geri al</button>
+        <button id="duzenle" class="baglanti" hidden>Metni düzenle</button>
+        <button id="temizle" class="ikincil kucuk" hidden>Temizle</button>
+      </div>
+    </div>
+    <div id="birak" class="birak" hidden>Dosyayı bırakın: UDF, Word (.docx), PDF veya metin</div>
+    <textarea id="metin" spellcheck="false" aria-label="Karar veya dava metni" placeholder="Davacı vekili dava dilekçesinde; müvekkilinin … ileri sürerek … talep etmiştir. Davalı vekili davanın reddini savunmuştur. Mahkemece … karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir."></textarea>
+    <div id="isaretli" class="isaretli" hidden tabindex="0" aria-label="İşaretlenmiş metin"></div>
+    <div id="gosterge" class="gosterge" hidden>
+      <span><i class="n-onama"></i>onamaya iten</span>
+      <span><i class="n-bozma"></i>bozmaya iten</span>
+      <span class="soluk">Renk koyulaştıkça etki artar. Etkisini görmek için işaretli öbeğin üzerine gelin, listede bulmak için tıklayın.</span>
+    </div>
+  </section>
+
+  <aside class="yan">
+    <div class="kume">
+      <div class="satir">
+        <button id="yukle" class="ikincil" title="UYAP (.udf), Word (.docx), PDF veya metin dosyası">Dosya yükle</button>
+        <input id="dosya" type="file" accept=".udf,.docx,.pdf,.txt,.html,.htm" hidden>
+        <button id="ornek" class="ikincil">Test kararı aç</button>
+        <select id="alan" aria-label="Test kararının alanı">
+          <option value="">Hukuk ve ceza</option><option value="hukuk">Yalnızca hukuk</option><option value="ceza">Yalnızca ceza</option>
+        </select>
+      </div>
+      <label class="etiket" for="daire">Dosyayı inceleyecek Yargıtay dairesi</label>
+      <select id="daire"><option value="">Bilinmiyor</option></select>
+      <p id="daire-not" class="not" hidden></p>
+      <fieldset class="secenek" id="girdi">
+        <legend>Modelin okuyacağı bölüm</legend>
+        <label><input type="radio" name="girdi" value="olgu" checked><span>Yalnızca olaylar</span></label>
+        <label><input type="radio" name="girdi" value="gerekce"><span>Olaylar ve gerekçe</span></label>
+      </fieldset>
+      <p id="girdi-not" class="not"></p>
+      <button id="tahmin" class="birincil" title="Kısayol: Ctrl + Enter">Hükmü tahmin et</button>
+      <p id="hata" class="uyari" role="alert" hidden></p>
+    </div>
+
+    <div id="sonuc-kutu" hidden aria-live="polite">
+      <div id="terazi" class="terazi"></div>
+      <p id="gercek" class="gercek"></p>
+
+      <h2>Kararın dayanağı</h2>
+      <div class="ayar">
+        <fieldset class="secenek"><legend class="gizli">Açıklamanın birimi</legend>
+          <label><input type="radio" name="birim" value="obek" checked><span>Söz öbekleri</span></label>
+          <label><input type="radio" name="birim" value="cumle"><span>Cümleler</span></label></fieldset>
+        <div class="satir">
+          <fieldset class="secenek"><legend class="gizli">Açıklanan model</legend>
+            <label><input type="radio" name="model" value="hukuki" checked><span>Hukuki öbek</span></label>
+            <label><input type="radio" name="model" value="tfidf"><span>TF-IDF</span></label>
+            <label><input type="radio" name="model" value="berturk"><span>BERTurk</span></label></fieldset>
+          <fieldset class="secenek" id="yontem-sec"><legend class="gizli">Açıklama yöntemi</legend>
+            <label><input type="radio" name="yontem" value="shap" checked><span>SHAP</span></label>
+            <label><input type="radio" name="yontem" value="lime"><span>LIME</span></label></fieldset>
+        </div>
+      </div>
+      <div id="katki"></div>
+
+      <h2>Benzer kararlar</h2>
+      <label class="kutu-secim"><input type="checkbox" id="ayni-daire"> Yalnızca seçilen dairenin kararları</label>
+      <div id="benzerler"></div>
+      <button id="emsale-git" class="ikincil tam">Bu dava için tüm emsalleri araştır</button>
+
+      <button id="rapor-dugme" class="birincil rapor-dugme">Raporu yazdır / PDF kaydet</button>
+      <p class="not">Tahmin, dayanaklar ve benzer kararlar tek bir raporda. Yazdırma penceresinde "PDF olarak kaydet"i seçin.</p>
+    </div>
+  </aside>
+</main>
+
+<main id="emsal" class="sayfa emsal" hidden>
+  <section class="e-ana">
+    <form id="e-form" class="kagit e-arama" autocomplete="off">
+      <label for="e-sorgu" class="e-etiket">Davayı anlatın ya da karar metnini yapıştırın</label>
+      <textarea id="e-sorgu" rows="4" placeholder="Örnek: İşçinin iş sözleşmesi, iki gün üst üste işe gelmediği gerekçesiyle işverence feshedilmiş; işçi mazeretli olduğunu ileri sürerek kıdem ve ihbar tazminatı istemiş."></textarea>
+      <div class="e-satir">
+        <input id="e-ifade" type="search" placeholder='Metinde geçsin: "haklı neden" devamsızlık' aria-label="Metinde geçmesi gereken ifadeler">
+        <button type="button" id="e-filtre-ac" class="ikincil" aria-expanded="false">Filtreler</button>
+        <button type="submit" class="birincil" id="e-ara">Emsal ara</button>
+      </div>
+      <div id="e-filtreler" class="e-filtreler" hidden>
+        <label id="e-yontem-kutu" hidden>Arama yöntemi<select id="e-yontem"><option value="anlamsal">Anlamsal (BERTurk)</option><option value="klasik">Klasik (TF-IDF + LSA)</option></select></label>
+        <label>Daire<select id="e-daire"><option value="">Tümü</option></select></label>
+        <label>Alan<select id="e-alan"><option value="">Hukuk ve ceza</option><option value="hukuk">Hukuk</option><option value="ceza">Ceza</option></select></label>
+        <label>Yıl<span class="e-yil"><select id="e-yil1" aria-label="Başlangıç yılı"><option value="">İlk yıl</option></select><select id="e-yil2" aria-label="Bitiş yılı"><option value="">Son yıl</option></select></span></label>
+        <label>Kanun maddesi<span class="acilir"><input id="e-madde" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Seçin ya da yazın"></span></label>
+        <label>Dava türü / suç<span class="acilir"><input id="e-dava" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Seçin ya da yazın"></span></label>
+        <label>Sonuç sayısı<select id="e-kac"><option>20</option><option selected>50</option><option>100</option></select></label>
+        <fieldset class="e-sonuclar"><legend>Sonuç</legend>
+          <label><input type="checkbox" value="Onama">Onama</label><label><input type="checkbox" value="Bozma">Bozma</label>
+          <label><input type="checkbox" value="Kısmen bozma">Kısmen bozma</label><label><input type="checkbox" value="Düzeltilerek onama">Düzeltilerek onama</label>
+          <label><input type="checkbox" value="Diğer">Diğer</label></fieldset>
+        <button type="button" id="e-temizle" class="baglanti">Filtreleri temizle</button>
+      </div>
+      <p id="e-hata" class="uyari" role="alert" hidden></p>
+    </form>
+    <div id="e-sonuc" aria-live="polite"></div>
+  </section>
+  <aside class="e-yan">
+    <div class="kagit e-kutu">
+      <h2>Seçilen kararlar <span id="e-secili-n" class="soluk">0</span></h2>
+      <div id="e-secili"><p class="not">Sonuçlardaki kutucuklarla karar seçin. Seçtiklerinizi karşılaştırabilir ve Word dosyası olarak alabilirsiniz.</p></div>
+      <div class="e-eylem">
+        <button id="e-karsilastir" class="ikincil" disabled>Yan yana karşılaştır</button>
+        <button id="e-word" class="birincil" disabled>Word dosyası indir</button>
+        <label class="kutu-secim"><input type="checkbox" id="e-tam"> Tam metinleri de ekle</label>
+        <button id="e-yazdir" class="baglanti" disabled>Yazdır / PDF kaydet</button>
+      </div>
+    </div>
+    <div class="kagit e-kutu">
+      <h2>Araştırma dosyası</h2>
+      <input id="e-ad" placeholder="Dosya adı, ör. Müvekkil A – devamsızlık feshi" aria-label="Araştırma adı">
+      <textarea id="e-not" rows="3" placeholder="Notlar (Word dosyasına da eklenir)" aria-label="Notlar"></textarea>
+      <button id="e-kaydet" class="ikincil">Kaydet</button>
+      <p id="e-kayit-not" class="not" hidden></p>
+      <h3 class="e-alt">Kayıtlı araştırmalar</h3>
+      <div id="e-kayitlar"><p class="not">Henüz kayıt yok.</p></div>
+    </div>
+  </aside>
+</main>
+<dialog id="e-pencere" class="e-pencere"><div class="e-pencere-ust"><h2 id="e-pencere-baslik"></h2><button class="baglanti" id="e-pencere-kapat">Kapat</button></div><div id="e-pencere-icerik"></div></dialog>
+
+<main id="sonuc" class="sayfa okuma" hidden></main>
+<main id="hata-s" class="sayfa okuma" hidden></main>
+<main id="dil" class="sayfa okuma" hidden></main>
+<main id="yontem" class="sayfa okuma" hidden></main>
+
+<div id="ipucu" class="ipucu" role="tooltip" hidden></div>
+<article id="rapor" class="rapor" aria-hidden="true"></article>
+<script src="uygulama.js"></script>
+<script src="emsal.js"></script>
+</body>
+</html>

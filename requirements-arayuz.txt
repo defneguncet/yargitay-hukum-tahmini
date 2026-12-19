@@ -1,0 +1,16 @@
+# Arayuz icin gereken paketler (islemci surumu). Baslat.bat kullanir.
+# Python 3.14 icin torch, numpy ve shap'in daha yeni surumleri gerekir.
+torch==2.7.1; python_version < "3.14"
+torch==2.9.1; python_version >= "3.14"
+numpy==2.2.6; python_version < "3.14"
+numpy==2.3.5; python_version >= "3.14"
+shap==0.49.1; python_version < "3.14"
+shap==0.51.0; python_version >= "3.14"
+transformers==4.57.1
+scikit-learn==1.7.2
+pandas==2.3.3
+scipy==1.16.2
+lime==0.2.0.1
+fastapi==0.120.0
+uvicorn==0.38.0
+pypdf==6.17.0

@@ -1,0 +1,70 @@
+{
+  "ham": 103647,
+  "ham_kaynak": {
+    "arsiv": 89647,
+    "site": 14000
+  },
+  "elenen": {
+    "olay anlatımı yok (yalnızca usul kalıbı)": 43985,
+    "onama/bozma hükmü yok": 25975,
+    "kısmi onama/bozma": 9542,
+    "karar düzeltme": 4976,
+    "düzeltilerek onama": 2829,
+    "yakın tekrar (seri dava)": 1386,
+    "kanun yararına bozma": 1046,
+    "olgu metni çok kısa": 709,
+    "aynı karar iki kaynakta da var": 48,
+    "kural etiketi resmi karar türüyle çelişiyor": 13
+  },
+  "elenen_site": {
+    "olay anlatımı yok (yalnızca usul kalıbı)": 3975,
+    "kısmi onama/bozma": 2862,
+    "yakın tekrar (seri dava)": 412,
+    "karar düzeltme": 334,
+    "düzeltilerek onama": 265,
+    "onama/bozma hükmü yok": 137,
+    "kanun yararına bozma": 73,
+    "olgu metni çok kısa": 48,
+    "aynı karar iki kaynakta da var": 48,
+    "kural etiketi resmi karar türüyle çelişiyor": 13
+  },
+  "kalan": 13138,
+  "kumeler": {
+    "egitim": {
+      "toplam": 7514,
+      "onama": 2858,
+      "bozma": 4656,
+      "ceza": 2071,
+      "site": 2401,
+      "yillar": "2015–2024",
+      "olgu_medyan_kelime": 192
+    },
+    "dogrulama": {
+      "toplam": 1611,
+      "onama": 613,
+      "bozma": 998,
+      "ceza": 444,
+      "site": 515,
+      "yillar": "2015–2024",
+      "olgu_medyan_kelime": 198
+    },
+    "test": {
+      "toplam": 1611,
+      "onama": 613,
+      "bozma": 998,
+      "ceza": 444,
+      "site": 515,
+      "yillar": "2015–2024",
+      "olgu_medyan_kelime": 198
+    },
+    "gelecek": {
+      "toplam": 2402,
+      "onama": 923,
+      "bozma": 1479,
+      "ceza": 1425,
+      "site": 2402,
+      "yillar": "2025–2026",
+      "olgu_medyan_kelime": 225
+    }
+  }
+}

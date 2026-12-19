@@ -1,0 +1,2243 @@
+{
+ "ayar": {
+  "en_az_karar": 20,
+  "en_az_pmi": 4.0,
+  "z": 1.0,
+  "kelime": true,
+  "yapisal": true,
+  "C": 3,
+  "oznitelik": 17487,
+  "secili_obek": 3680,
+  "dogrulama": 0.7539455296100706
+ },
+ "esik": 0.58,
+ "kalibrasyon": [
+  0.9338668942401657,
+  0.3018214236333315
+ ],
+ "sozluk": {
+  "istatistik": 11701,
+  "hukuki": 10233,
+  "secili": 3680
+ },
+ "izgara": [
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 27611,
+   "secili_obek": 18386,
+   "dogrulama": 0.7356666946614037
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 27611,
+   "secili_obek": 18386,
+   "dogrulama": 0.7446148055363797
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 27611,
+   "secili_obek": 18386,
+   "dogrulama": 0.7483702100267582
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 27549,
+   "secili_obek": 18386,
+   "dogrulama": 0.7336242409735695
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 27549,
+   "secili_obek": 18386,
+   "dogrulama": 0.7390049374842795
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 27549,
+   "secili_obek": 18386,
+   "dogrulama": 0.7426309442375213
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 13522,
+   "secili_obek": 18386,
+   "dogrulama": 0.7337557673126316
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 13522,
+   "secili_obek": 18386,
+   "dogrulama": 0.738474025974026
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 13522,
+   "secili_obek": 18386,
+   "dogrulama": 0.7473881406120585
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 13460,
+   "secili_obek": 18386,
+   "dogrulama": 0.7191654626776584
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 13460,
+   "secili_obek": 18386,
+   "dogrulama": 0.7282138976102295
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 13460,
+   "secili_obek": 18386,
+   "dogrulama": 0.7310186649794369
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 19756,
+   "secili_obek": 7386,
+   "dogrulama": 0.7367925585216628
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 19756,
+   "secili_obek": 7386,
+   "dogrulama": 0.74942630254334
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 19756,
+   "secili_obek": 7386,
+   "dogrulama": 0.7428827422301162
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 19694,
+   "secili_obek": 7386,
+   "dogrulama": 0.7378956845896253
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 19694,
+   "secili_obek": 7386,
+   "dogrulama": 0.7482005655365457
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 19694,
+   "secili_obek": 7386,
+   "dogrulama": 0.7378316455777383
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 5667,
+   "secili_obek": 7386,
+   "dogrulama": 0.7334937800618666
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 5667,
+   "secili_obek": 7386,
+   "dogrulama": 0.753440817005673
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 5667,
+   "secili_obek": 7386,
+   "dogrulama": 0.7442173719376393
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 5605,
+   "secili_obek": 7386,
+   "dogrulama": 0.7187581646064187
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 5605,
+   "secili_obek": 7386,
+   "dogrulama": 0.7238833005589214
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 5605,
+   "secili_obek": 7386,
+   "dogrulama": 0.7048459101382489
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 15632,
+   "secili_obek": 1644,
+   "dogrulama": 0.7366622557795595
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 15632,
+   "secili_obek": 1644,
+   "dogrulama": 0.7414752712413696
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 15632,
+   "secili_obek": 1644,
+   "dogrulama": 0.7392709961631376
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 15570,
+   "secili_obek": 1644,
+   "dogrulama": 0.734923899629782
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 15570,
+   "secili_obek": 1644,
+   "dogrulama": 0.7344896044021593
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 15570,
+   "secili_obek": 1644,
+   "dogrulama": 0.7285136501516684
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 1543,
+   "secili_obek": 1644,
+   "dogrulama": 0.7392122987770889
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 1543,
+   "secili_obek": 1644,
+   "dogrulama": 0.7355897347510758
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 1543,
+   "secili_obek": 1644,
+   "dogrulama": 0.7353790970651248
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 1481,
+   "secili_obek": 1644,
+   "dogrulama": 0.7056775316761775
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 1481,
+   "secili_obek": 1644,
+   "dogrulama": 0.6981337130864937
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 1481,
+   "secili_obek": 1644,
+   "dogrulama": 0.7062795473301049
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 14466,
+   "secili_obek": 336,
+   "dogrulama": 0.7379815100154083
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 14466,
+   "secili_obek": 336,
+   "dogrulama": 0.7419479606188467
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 14466,
+   "secili_obek": 336,
+   "dogrulama": 0.7422977253095306
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 14404,
+   "secili_obek": 336,
+   "dogrulama": 0.725309478379932
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 14404,
+   "secili_obek": 336,
+   "dogrulama": 0.7197125697125697
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 14404,
+   "secili_obek": 336,
+   "dogrulama": 0.7197372320339841
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 377,
+   "secili_obek": 336,
+   "dogrulama": 0.7307070819635593
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 377,
+   "secili_obek": 336,
+   "dogrulama": 0.7235404790654573
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 377,
+   "secili_obek": 336,
+   "dogrulama": 0.7223127064476753
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 315,
+   "secili_obek": 336,
+   "dogrulama": 0.6876032454361055
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 315,
+   "secili_obek": 336,
+   "dogrulama": 0.6871996505024027
+  },
+  {
+   "en_az_karar": 10,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 315,
+   "secili_obek": 336,
+   "dogrulama": 0.6851248800628035
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 21556,
+   "secili_obek": 8769,
+   "dogrulama": 0.7350086813488075
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 21556,
+   "secili_obek": 8769,
+   "dogrulama": 0.7508326980040245
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 21556,
+   "secili_obek": 8769,
+   "dogrulama": 0.7461155367864265
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 21494,
+   "secili_obek": 8769,
+   "dogrulama": 0.7297218822503236
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 21494,
+   "secili_obek": 8769,
+   "dogrulama": 0.7386863376479043
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 21494,
+   "secili_obek": 8769,
+   "dogrulama": 0.7418079843846181
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 7244,
+   "secili_obek": 8769,
+   "dogrulama": 0.7394249881022368
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 7244,
+   "secili_obek": 8769,
+   "dogrulama": 0.7476496859151469
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 7244,
+   "secili_obek": 8769,
+   "dogrulama": 0.7476679429168116
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 7182,
+   "secili_obek": 8769,
+   "dogrulama": 0.7303024370567819
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 7182,
+   "secili_obek": 8769,
+   "dogrulama": 0.7342321403351082
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 7182,
+   "secili_obek": 8769,
+   "dogrulama": 0.7188181418242563
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 17583,
+   "secili_obek": 3793,
+   "dogrulama": 0.7376385687150409
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 17583,
+   "secili_obek": 3793,
+   "dogrulama": 0.7506854668521674
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 17583,
+   "secili_obek": 3793,
+   "dogrulama": 0.7514911559029207
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 17521,
+   "secili_obek": 3793,
+   "dogrulama": 0.7366482620672106
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 17521,
+   "secili_obek": 3793,
+   "dogrulama": 0.7461155367864265
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 17521,
+   "secili_obek": 3793,
+   "dogrulama": 0.7345547626447377
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 3271,
+   "secili_obek": 3793,
+   "dogrulama": 0.7394951958388745
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 3271,
+   "secili_obek": 3793,
+   "dogrulama": 0.749816467133499
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 3271,
+   "secili_obek": 3793,
+   "dogrulama": 0.7308868780614584
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 3209,
+   "secili_obek": 3793,
+   "dogrulama": 0.710431723899859
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 3209,
+   "secili_obek": 3793,
+   "dogrulama": 0.7154905779254253
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 3209,
+   "secili_obek": 3793,
+   "dogrulama": 0.7077108383660446
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 15330,
+   "secili_obek": 1007,
+   "dogrulama": 0.7367925585216628
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 15330,
+   "secili_obek": 1007,
+   "dogrulama": 0.7471898833845141
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 15330,
+   "secili_obek": 1007,
+   "dogrulama": 0.7448017817936426
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 15268,
+   "secili_obek": 1007,
+   "dogrulama": 0.7366482620672106
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 15268,
+   "secili_obek": 1007,
+   "dogrulama": 0.7353509824982625
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 15268,
+   "secili_obek": 1007,
+   "dogrulama": 0.7317269919895916
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 1018,
+   "secili_obek": 1007,
+   "dogrulama": 0.7423846173395082
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 1018,
+   "secili_obek": 1007,
+   "dogrulama": 0.7434649832090674
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 1018,
+   "secili_obek": 1007,
+   "dogrulama": 0.7470315796152076
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 956,
+   "secili_obek": 1007,
+   "dogrulama": 0.708816784775858
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 956,
+   "secili_obek": 1007,
+   "dogrulama": 0.7076988720762609
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 956,
+   "secili_obek": 1007,
+   "dogrulama": 0.6996568434650511
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 14655,
+   "secili_obek": 290,
+   "dogrulama": 0.739362562692121
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 14655,
+   "secili_obek": 290,
+   "dogrulama": 0.7450571873237989
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 14655,
+   "secili_obek": 290,
+   "dogrulama": 0.741506132088894
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 14593,
+   "secili_obek": 290,
+   "dogrulama": 0.7343075260817968
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 14593,
+   "secili_obek": 290,
+   "dogrulama": 0.7397525176582668
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 14593,
+   "secili_obek": 290,
+   "dogrulama": 0.7236940352086385
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 343,
+   "secili_obek": 290,
+   "dogrulama": 0.7306352911463646
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 343,
+   "secili_obek": 290,
+   "dogrulama": 0.7353415199287436
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 343,
+   "secili_obek": 290,
+   "dogrulama": 0.7392843006693717
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 281,
+   "secili_obek": 290,
+   "dogrulama": 0.6853556424320224
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 281,
+   "secili_obek": 290,
+   "dogrulama": 0.6852997491193347
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 3.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 281,
+   "secili_obek": 290,
+   "dogrulama": 0.6832613035605787
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 21300,
+   "secili_obek": 8473,
+   "dogrulama": 0.7367278330298361
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 21300,
+   "secili_obek": 8473,
+   "dogrulama": 0.7489082909729268
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 21300,
+   "secili_obek": 8473,
+   "dogrulama": 0.7480744929550768
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 21238,
+   "secili_obek": 8473,
+   "dogrulama": 0.7353790970651248
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 21238,
+   "secili_obek": 8473,
+   "dogrulama": 0.7454284576535805
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 21238,
+   "secili_obek": 8473,
+   "dogrulama": 0.7367932377806965
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 6989,
+   "secili_obek": 8473,
+   "dogrulama": 0.7355391897527184
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 6989,
+   "secili_obek": 8473,
+   "dogrulama": 0.7470574358525702
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 6989,
+   "secili_obek": 8473,
+   "dogrulama": 0.7501307316195289
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 6927,
+   "secili_obek": 8473,
+   "dogrulama": 0.7296170514537861
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 6927,
+   "secili_obek": 8473,
+   "dogrulama": 0.7329777784827193
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 0.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 6927,
+   "secili_obek": 8473,
+   "dogrulama": 0.7245314153498467
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 17487,
+   "secili_obek": 3680,
+   "dogrulama": 0.7369194591416813
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 17487,
+   "secili_obek": 3680,
+   "dogrulama": 0.7518701584630925
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 17487,
+   "secili_obek": 3680,
+   "dogrulama": 0.7539455296100706
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 17425,
+   "secili_obek": 3680,
+   "dogrulama": 0.7392709961631376
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 17425,
+   "secili_obek": 3680,
+   "dogrulama": 0.745014245014245
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 17425,
+   "secili_obek": 3680,
+   "dogrulama": 0.7328843883407481
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 3176,
+   "secili_obek": 3680,
+   "dogrulama": 0.7394257478455508
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 3176,
+   "secili_obek": 3680,
+   "dogrulama": 0.7479631442723957
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 3176,
+   "secili_obek": 3680,
+   "dogrulama": 0.7369232964454451
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 3114,
+   "secili_obek": 3680,
+   "dogrulama": 0.7129886181700589
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 3114,
+   "secili_obek": 3680,
+   "dogrulama": 0.7200394485945444
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 1.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 3114,
+   "secili_obek": 3680,
+   "dogrulama": 0.7181487446435249
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 15317,
+   "secili_obek": 993,
+   "dogrulama": 0.7379815100154083
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 15317,
+   "secili_obek": 993,
+   "dogrulama": 0.7484507817217485
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 15317,
+   "secili_obek": 993,
+   "dogrulama": 0.748523790506618
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 15255,
+   "secili_obek": 993,
+   "dogrulama": 0.7413303981963109
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 15255,
+   "secili_obek": 993,
+   "dogrulama": 0.7358698441564202
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 15255,
+   "secili_obek": 993,
+   "dogrulama": 0.7347508048608158
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 1006,
+   "secili_obek": 993,
+   "dogrulama": 0.7408853916983424
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 1006,
+   "secili_obek": 993,
+   "dogrulama": 0.7458147697990594
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 1006,
+   "secili_obek": 993,
+   "dogrulama": 0.7405315472280141
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 944,
+   "secili_obek": 993,
+   "dogrulama": 0.7127021280924886
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 944,
+   "secili_obek": 993,
+   "dogrulama": 0.7087125576036866
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 2.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 944,
+   "secili_obek": 993,
+   "dogrulama": 0.7120058453314734
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 14639,
+   "secili_obek": 275,
+   "dogrulama": 0.7406156272945628
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 14639,
+   "secili_obek": 275,
+   "dogrulama": 0.7471309158266617
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 14639,
+   "secili_obek": 275,
+   "dogrulama": 0.7398066307965633
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 14577,
+   "secili_obek": 275,
+   "dogrulama": 0.7329404931830487
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 14577,
+   "secili_obek": 275,
+   "dogrulama": 0.7376860256665623
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": true,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 14577,
+   "secili_obek": 275,
+   "dogrulama": 0.7269714739173867
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 0.3,
+   "oznitelik": 328,
+   "secili_obek": 275,
+   "dogrulama": 0.7352054504267299
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 1,
+   "oznitelik": 328,
+   "secili_obek": 275,
+   "dogrulama": 0.7365958255214984
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": true,
+   "C": 3,
+   "oznitelik": 328,
+   "secili_obek": 275,
+   "dogrulama": 0.7384439880471495
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 0.3,
+   "oznitelik": 266,
+   "secili_obek": 275,
+   "dogrulama": 0.6839091966210611
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 1,
+   "oznitelik": 266,
+   "secili_obek": 275,
+   "dogrulama": 0.6821129677029709
+  },
+  {
+   "en_az_karar": 20,
+   "en_az_pmi": 4.0,
+   "z": 3.0,
+   "kelime": false,
+   "yapisal": false,
+   "C": 3,
+   "oznitelik": 266,
+   "secili_obek": 275,
+   "dogrulama": 0.6808259756693797
+  }
+ ],
+ "kumeler": {
+  "dogrulama": {
+   "n": 1611,
+   "kalan_n": 1279,
+   "modeller": {
+    "hukuki": {
+     "makro_f1": 0.7566777151848441,
+     "makro_f1_kalan": 0.7040807246166016,
+     "auc": 0.8418370182452999,
+     "dogruluk": 0.7622594661700807,
+     "brier": 0.15639689529910725,
+     "ece": 0.04614267594606643
+    },
+    "tfidf": {
+     "makro_f1": 0.7552136752136751,
+     "makro_f1_kalan": 0.7061555248275224,
+     "auc": 0.8414152938830353,
+     "dogruluk": 0.7616387337057728
+    },
+    "obek": {
+     "makro_f1": 0.7417127377266696,
+     "makro_f1_kalan": 0.6878574932548442,
+     "auc": 0.831704191417092,
+     "dogruluk": 0.7479826194909994
+    },
+    "berturk": {
+     "makro_f1": 0.7403587422997627,
+     "makro_f1_kalan": 0.6792958256992339,
+     "auc": 0.8387378345598211,
+     "dogruluk": 0.7430167597765364
+    }
+   }
+  },
+  "test": {
+   "n": 1611,
+   "kalan_n": 1274,
+   "modeller": {
+    "hukuki": {
+     "makro_f1": 0.7455012307953485,
+     "makro_f1_kalan": 0.6845883073440691,
+     "auc": 0.8406355941900113,
+     "dogruluk": 0.750465549348231,
+     "brier": 0.1568588456394352,
+     "ece": 0.028408147746934866,
+     "tfidf_fark_ga": [
+      -0.02009992250693398,
+      0.014151959071876703
+     ],
+     "tfidf_fark_ga_kalan": [
+      -0.03344409163530169,
+      0.012155625724350114
+     ]
+    },
+    "tfidf": {
+     "makro_f1": 0.7490018517923851,
+     "makro_f1_kalan": 0.6947704072181372,
+     "auc": 0.8410998179066126,
+     "dogruluk": 0.7560521415270018
+    },
+    "obek": {
+     "makro_f1": 0.7472655019763406,
+     "makro_f1_kalan": 0.6879129929480727,
+     "auc": 0.8377668877722819,
+     "dogruluk": 0.7523277467411545
+    },
+    "berturk": {
+     "makro_f1": 0.7478683333092655,
+     "makro_f1_kalan": 0.6857693602178503,
+     "auc": 0.8435917512022414,
+     "dogruluk": 0.7510862818125388
+    }
+   },
+   "kalibrasyon": [
+    {
+     "aralik": "%0-20",
+     "n": 124,
+     "ortalama_tahmin": 0.1447177851565146,
+     "gercek_bozma": 0.20967741935483872
+    },
+    {
+     "aralik": "%20-40",
+     "n": 326,
+     "ortalama_tahmin": 0.30169158717732,
+     "gercek_bozma": 0.294478527607362
+    },
+    {
+     "aralik": "%40-60",
+     "n": 352,
+     "ortalama_tahmin": 0.49547837409017137,
+     "gercek_bozma": 0.5085227272727273
+    },
+    {
+     "aralik": "%60-80",
+     "n": 242,
+     "ortalama_tahmin": 0.6922607578787838,
+     "gercek_bozma": 0.628099173553719
+    },
+    {
+     "aralik": "%80-100",
+     "n": 567,
+     "ortalama_tahmin": 0.9402085092653655,
+     "gercek_bozma": 0.9611992945326279
+    }
+   ]
+  },
+  "gelecek": {
+   "n": 2402,
+   "kalan_n": 1868,
+   "modeller": {
+    "hukuki": {
+     "makro_f1": 0.6477663885776341,
+     "makro_f1_kalan": 0.568869891163831,
+     "auc": 0.7299645378381487,
+     "dogruluk": 0.6623646960865945,
+     "brier": 0.20473921801433975,
+     "ece": 0.061653788666969384,
+     "tfidf_fark_ga": [
+      -0.025444786096429226,
+      0.013495298699604141
+     ],
+     "tfidf_fark_ga_kalan": [
+      -0.03282651599473642,
+      0.010607346231134454
+     ]
+    },
+    "tfidf": {
+     "makro_f1": 0.6533192275252304,
+     "makro_f1_kalan": 0.5802954558220526,
+     "auc": 0.7162038125669814,
+     "dogruluk": 0.6694421315570358
+    },
+    "obek": {
+     "makro_f1": 0.6289957891172537,
+     "makro_f1_kalan": 0.5486209026584439,
+     "auc": 0.6887189889218287,
+     "dogruluk": 0.644879267277269
+    },
+    "berturk": {
+     "makro_f1": 0.6447303955554322,
+     "makro_f1_kalan": 0.5561752978857637,
+     "auc": 0.736941595482292,
+     "dogruluk": 0.6536219816819318
+    }
+   },
+   "kalibrasyon": [
+    {
+     "aralik": "%0-20",
+     "n": 37,
+     "ortalama_tahmin": 0.15983871569235686,
+     "gercek_bozma": 0.13513513513513514
+    },
+    {
+     "aralik": "%20-40",
+     "n": 389,
+     "ortalama_tahmin": 0.3239734840303228,
+     "gercek_bozma": 0.38303341902313626
+    },
+    {
+     "aralik": "%40-60",
+     "n": 618,
+     "ortalama_tahmin": 0.5034387811895956,
+     "gercek_bozma": 0.517799352750809
+    },
+    {
+     "aralik": "%60-80",
+     "n": 578,
+     "ortalama_tahmin": 0.6906155512205023,
+     "gercek_bozma": 0.6020761245674741
+    },
+    {
+     "aralik": "%80-100",
+     "n": 780,
+     "ortalama_tahmin": 0.9175491666680988,
+     "gercek_bozma": 0.8423076923076923
+    }
+   ]
+  }
+ },
+ "en_etkili": {
+  "BOZMA": [
+   [
+    "başvurunun kabulü",
+    2.4092533182905407,
+    3.6716408778953267
+   ],
+   [
+    "davacı vekili avukat tarafından",
+    2.301496873378985,
+    5.92709461650647
+   ],
+   [
+    "taraf vekillerince temyiz edilmiştir",
+    2.2690856161682844,
+    1.9860166963204533
+   ],
+   [
+    "türk ceza kanunu nun",
+    2.26411440696236,
+    2.5882832396119753
+   ],
+   [
+    "hatalı olduğunu",
+    2.223155380145769,
+    6.439138760767251
+   ],
+   [
+    "yapılan yargılama",
+    2.1047173302566664,
+    2.1920036162288703
+   ],
+   [
+    "savcısının temyiz istemi",
+    2.079472607144243,
+    2.8270157801237055
+   ],
+   [
+    "icrai davranışla görevi kötüye kullanma",
+    2.0408782630990285,
+    3.5984976470224335
+   ],
+   [
+    "yeterli delil bulunmadığına",
+    1.9796612639855078,
+    1.4848609718996821
+   ],
+   [
+    "dilekçesinde özetle",
+    1.9590515212749577,
+    8.192991693670724
+   ],
+   [
+    "yukarıda belirtilen kararı",
+    1.924363904291903,
+    2.576801581485673
+   ],
+   [
+    "kararı ile sanık hakkında",
+    1.8966089051872996,
+    2.432616317345459
+   ],
+   [
+    "müvekkilinin yaralandığını",
+    1.8128462232132254,
+    2.086870145275887
+   ],
+   [
+    "davanın kabulüne karar verilmiştir",
+    1.7882034926274955,
+    3.4300691152960985
+   ],
+   [
+    "suçun unsurlarının oluşmadığına",
+    1.7869388078342758,
+    1.8571369871976504
+   ],
+   [
+    "kararın bozulmasına ilişkindir",
+    1.7733353605083855,
+    3.229133874780033
+   ],
+   [
+    "davalıya trafik sigortalı",
+    1.7196591176304934,
+    1.5286833678144924
+   ],
+   [
+    "savcısının temyiz isteği",
+    1.6937312868478298,
+    2.4229136707845167
+   ],
+   [
+    "mahkûmiyetine karar verilmiştir",
+    1.67112377449496,
+    3.30968390276181
+   ],
+   [
+    "kanun la değişik",
+    1.6667973554581388,
+    1.4994451781972418
+   ]
+  ],
+  "ONAMA": [
+   [
+    "beraatine karar verilmiştir",
+    -2.6310713282426583,
+    -3.490600781441108
+   ],
+   [
+    "ek kararı",
+    -2.5408982372705164,
+    -5.318426483426058
+   ],
+   [
+    "bozma kararı üzerine",
+    -2.4509836033577304,
+    -2.4077012087193532
+   ],
+   [
+    "bozulması gerektiğine ilişkindir",
+    -2.337018512671163,
+    -2.8706869837442146
+   ],
+   [
+    "yapılan istinaf başvurusunun",
+    -2.16798380606132,
+    -5.135156393127462
+   ],
+   [
+    "bozulmasına karar verilmiştir",
+    -2.1593572730528967,
+    -4.278226181528748
+   ],
+   [
+    "reddine karar verilmiştir",
+    -2.1004879506497067,
+    -5.110067166551009
+   ],
+   [
+    "kararı verilmiştir",
+    -2.080493403368047,
+    -3.5109579343722888
+   ],
+   [
+    "esastan reddedilmiş",
+    -2.0611945962170855,
+    -5.580316531276676
+   ],
+   [
+    "temyiz talebinin reddine",
+    -1.9113469071020177,
+    -3.577150003732487
+   ],
+   [
+    "davacı vekili temyiz etmiştir",
+    -1.905950544765256,
+    -4.624241798613337
+   ],
+   [
+    "ihbar olunan",
+    -1.8890633710237419,
+    -1.5490069864800624
+   ],
+   [
+    "temyiz etmiştir",
+    -1.8555134645833407,
+    -3.384782045699802
+   ],
+   [
+    "kamu davasının",
+    -1.8094156644976866,
+    -1.699697350576685
+   ],
+   [
+    "cezalandırılması istemiyle dava açılmıştır",
+    -1.778046847858485,
+    -2.7025349225152913
+   ],
+   [
+    "temyiz istemi",
+    -1.7668716522457382,
+    -2.250477470548909
+   ],
+   [
+    "karar verilmiş olup",
+    -1.7436206633633584,
+    -3.531580968105373
+   ],
+   [
+    "suça konu",
+    -1.7297041327573959,
+    -4.0819448519614685
+   ],
+   [
+    "itiraz üzerine",
+    -1.7263530805318597,
+    -2.3029716000005678
+   ],
+   [
+    "tespit edilmiştir",
+    -1.6940060386038662,
+    -2.8714051030837253
+   ]
+  ]
+ },
+ "yapisal": [
+  [
+   "Daire: 20. Hukuk Dairesi",
+   -2.2431008462908455
+  ],
+  [
+   "Daire: 17. Hukuk Dairesi",
+   -2.1944453304099207
+  ],
+  [
+   "Daire: 14. Hukuk Dairesi",
+   2.161320383589797
+  ],
+  [
+   "Daire: 9. Hukuk Dairesi",
+   2.1606720250320444
+  ],
+  [
+   "Daire: 22. Hukuk Dairesi",
+   2.1345587029966224
+  ],
+  [
+   "Daire: (Kapatılan) 14. Hukuk Dairesi",
+   2.0154036517509004
+  ],
+  [
+   "Daire: Ceza Genel Kurulu",
+   1.9573634718648751
+  ],
+  [
+   "Daire: 16. Hukuk Dairesi",
+   -1.7858302519881692
+  ],
+  [
+   "Daire: (Kapatılan) 15. Hukuk Dairesi",
+   1.7775001517767341
+  ],
+  [
+   "Daire: 2. Hukuk Dairesi",
+   1.7668015448816656
+  ],
+  [
+   "Daire: (Kapatılan) 20. Hukuk Dairesi",
+   -1.7135225067336168
+  ],
+  [
+   "Daire: 10. Hukuk Dairesi",
+   1.6917668996029216
+  ],
+  [
+   "Daire: 19. Hukuk Dairesi",
+   -1.6873920447561062
+  ],
+  [
+   "Daire: 6. Hukuk Dairesi",
+   1.661393458951997
+  ],
+  [
+   "Daire: (Kapatılan) 17. Hukuk Dairesi",
+   -1.6537991635746363
+  ],
+  [
+   "Daire: 11. Hukuk Dairesi",
+   -1.6267950993474998
+  ],
+  [
+   "Daire: (Kapatılan) 19. Hukuk Dairesi",
+   -1.4840936787510186
+  ],
+  [
+   "Daire: 15. Hukuk Dairesi",
+   1.4501778137530548
+  ],
+  [
+   "Daire: 7. Hukuk Dairesi",
+   1.4426203812548954
+  ],
+  [
+   "Daire: (Kapatılan) 23. Hukuk Dairesi",
+   -1.3854115646881535
+  ],
+  [
+   "Daire: 4. Hukuk Dairesi",
+   -1.3675019466087188
+  ],
+  [
+   "Daire: 12. Ceza Dairesi",
+   -1.3300773444435483
+  ],
+  [
+   "Yerel mahkeme: Ağır ceza",
+   -1.299010440735797
+  ],
+  [
+   "Yerel mahkeme: İcra",
+   1.2729903307816377
+  ],
+  [
+   "Daire: 5. Hukuk Dairesi",
+   -1.1877125252845326
+  ],
+  [
+   "Daire: (Kapatılan) 22. Hukuk Dairesi",
+   1.170425649338919
+  ],
+  [
+   "Daire: 13. Hukuk Dairesi",
+   1.1188823533310897
+  ],
+  [
+   "Daire: (Kapatılan) 21. Hukuk Dairesi",
+   1.116543884961572
+  ],
+  [
+   "Daire: 18. Hukuk Dairesi",
+   0.9843926589122229
+  ],
+  [
+   "Daire: (Kapatılan) 13. Hukuk Dairesi",
+   0.9634203510264698
+  ],
+  [
+   "Daire: 7. Ceza Dairesi",
+   -0.9452457806208945
+  ],
+  [
+   "Yerel mahkeme: Asliye ceza",
+   -0.8893381357821248
+  ],
+  [
+   "Daire: 2. Ceza Dairesi",
+   -0.8881056601524163
+  ],
+  [
+   "Daire: 6. Ceza Dairesi",
+   -0.796714973015148
+  ],
+  [
+   "Yerel mahkeme: Bölge adliye mahkemesi (istinaf)",
+   -0.7679745130211914
+  ],
+  [
+   "Yerel mahkeme: Aile",
+   0.7603527874983095
+  ],
+  [
+   "Daire: 8. Ceza Dairesi",
+   -0.7590866033385538
+  ],
+  [
+   "Daire: 8. Hukuk Dairesi",
+   -0.7556252165286368
+  ],
+  [
+   "Daire: 1. Hukuk Dairesi",
+   0.7429307311935988
+  ],
+  [
+   "Daire: 10. Ceza Dairesi",
+   -0.6499368702770694
+  ],
+  [
+   "Daire: 3. Ceza Dairesi",
+   -0.6495588730763708
+  ],
+  [
+   "Daire: 1. Ceza Dairesi",
+   -0.5983668881774719
+  ],
+  [
+   "Yerel mahkeme: Çocuk mahkemesi",
+   -0.5489039735482676
+  ],
+  [
+   "Daire: 21. Hukuk Dairesi",
+   0.5318887176510045
+  ],
+  [
+   "Daire: (Kapatılan) 16. Hukuk Dairesi",
+   -0.5281860681856033
+  ],
+  [
+   "Daire: 4. Ceza Dairesi",
+   -0.4714317830927414
+  ],
+  [
+   "Daire: 9. Ceza Dairesi",
+   -0.38404126008973644
+  ],
+  [
+   "Daire: infrequent_sklearn",
+   0.38246643643188477
+  ],
+  [
+   "Yerel mahkeme: Fikri ve sınai haklar",
+   -0.35347735959559295
+  ],
+  [
+   "Yerel mahkeme: Tüketici",
+   0.34986927255744643
+  ],
+  [
+   "Yerel mahkeme: infrequent_sklearn",
+   0.32078882442699963
+  ],
+  [
+   "Yerel mahkeme: Sulh hukuk",
+   0.31297864919301127
+  ],
+  [
+   "Yerel mahkeme: Asliye hukuk",
+   0.30231421227973326
+  ],
+  [
+   "Daire: 11. Ceza Dairesi",
+   0.28858892033075895
+  ],
+  [
+   "Yerel mahkeme: İş mahkemesi",
+   0.27621608849439966
+  ],
+  [
+   "Yerel mahkeme: Kadastro",
+   0.21472345001486987
+  ],
+  [
+   "Daire: 5. Ceza Dairesi",
+   -0.20790889284220762
+  ],
+  [
+   "Yerel mahkeme: Belirtilmemiş",
+   0.18642029720943246
+  ],
+  [
+   "Daire: 3. Hukuk Dairesi",
+   -0.12064259178281238
+  ],
+  [
+   "Yerel mahkeme: Ticaret",
+   -0.04502741058169858
+  ],
+  [
+   "Daire: 12. Hukuk Dairesi",
+   -0.03670300268665099
+  ],
+  [
+   "Yerel mahkeme: Diğer",
+   -0.025040657301063026
+  ]
+ ]
+}

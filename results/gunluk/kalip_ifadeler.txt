@@ -1,0 +1,58 @@
+olgu 4706 422 {'BOZMA_test': {'n': 114, 'ayni_yon': 0.9736842105263158, 'ters_ve_guclu': 0.0}, 'ONAMA_test': {'n': 169, 'ayni_yon': 0.9881656804733728, 'ters_ve_guclu': 0.0}, 'BOZMA_gelecek': {'n': 54, 'ayni_yon': 0.5555555555555556, 'ters_ve_guclu': 0.12962962962962962}, 'ONAMA_gelecek': {'n': 75, 'ayni_yon': 0.5066666666666667, 'ters_ve_guclu': 0.3333333333333333}}
+
+ olgu BOZMA 4706
+  vekili temyiz dilekçesinde                              egitim n321 %88 (beklenen %68) z10.0  test n78 %90 (beklenen %69) z5.2  gelecek n463 %100 (beklenen %99) z2.4
+  vekili istinaf dilekçesinde özetle                      egitim n124 %98 (beklenen %62) z9.8  test n38 %95 (beklenen %67) z4.5  gelecek n38 %100 (beklenen %100) z0.0
+  tarih ve sayısı belirtilen kararı                       egitim n458 %89 (beklenen %78) z8.1  test n110 %91 (beklenen %81) z3.5  gelecek n631 %83 (beklenen %85) z-3.6
+  vekili dava dilekçesinde                                egitim n637 %82 (beklenen %70) z8.9  test n148 %82 (beklenen %70) z4.6  gelecek n661 %83 (beklenen %82) z2.2
+  hukuk mahkemesi                                         egitim n2683 %67 (beklenen %62) z8.7  test n555 %64 (beklenen %60) z3.3  gelecek n507 %78 (beklenen %77) z0.1
+  dava davacı idare vekili dava                           egitim n59 %98 (beklenen %51) z7.8  test n18 %100 (beklenen %57) z4.1  gelecek n21 %100 (beklenen %100) z0.0
+  kararı ile davanın kabulüne                             egitim n84 %96 (beklenen %65) z7.2  test n19 %100 (beklenen %60) z4.0  gelecek n60 %100 (beklenen %100) z0.3
+  hatalı olduğunu                                         egitim n219 %93 (beklenen %76) z7.1  test n53 %89 (beklenen %79) z2.2  gelecek n225 %91 (beklenen %92) z-0.5
+  vekili avukat tarafından                                egitim n113 %95 (beklenen %71) z6.6  test n9 %89 (beklenen %70) z1.3  gelecek n1 %100 (beklenen %98) z0.1
+  ileri sürmüştür                                         egitim n79 %95 (beklenen %66) z6.3  test n23 %96 (beklenen %70) z3.2  gelecek n128 %100 (beklenen %100) z0.1
+  daireye tevdi edilmiştir                                egitim n242 %65 (beklenen %49) z6.2  test n47 %51 (beklenen %50) z0.2  gelecek n0 %0 (beklenen %0) z0.0
+  adına tesciline karar verilmiştir                       egitim n53 %100 (beklenen %66) z6.0  test n16 %88 (beklenen %61) z2.4  gelecek n11 %100 (beklenen %99) z0.3
+
+ olgu ONAMA 4706
+  hukuk dairesi                                           egitim n1268 %56 (beklenen %67) z-12.6  test n279 %61 (beklenen %71) z-5.6  gelecek n804 %76 (beklenen %78) z-4.1
+  karara karşı                                            egitim n477 %34 (beklenen %56) z-11.8  test n98 %37 (beklenen %60) z-5.9  gelecek n216 %56 (beklenen %60) z-3.6
+  hukuk dairesince                                        egitim n258 %29 (beklenen %58) z-11.6  test n56 %39 (beklenen %64) z-4.8  gelecek n16 %94 (beklenen %94) z-0.1
+  yapılan istinaf başvurusunun                            egitim n185 %21 (beklenen %52) z-10.8  test n39 %21 (beklenen %59) z-6.1  gelecek n6 %83 (beklenen %73) z0.6
+  vekili tarafından istinaf                               egitim n268 %33 (beklenen %54) z-8.5  test n59 %39 (beklenen %57) z-3.6  gelecek n372 %90 (beklenen %87) z2.6
+  esastan reddine karar verilmiş                          egitim n210 %30 (beklenen %54) z-7.8  test n48 %31 (beklenen %55) z-3.7  gelecek n216 %40 (beklenen %52) z-4.9
+  ilk derece mahkemesince                                 egitim n1416 %47 (beklenen %54) z-7.4  test n321 %50 (beklenen %57) z-4.1  gelecek n1036 %60 (beklenen %53) z9.2
+  idare vekilince temyiz edilmiştir                       egitim n141 %27 (beklenen %51) z-7.0  test n29 %24 (beklenen %57) z-4.3  gelecek n1 %0 (beklenen %58) z-1.2
+  istenmiş ve temyiz dilekçesinin süresi                  egitim n371 %25 (beklenen %37) z-7.2  test n98 %30 (beklenen %36) z-2.0  gelecek n0 %0 (beklenen %0) z0.0
+  tarih ve sayısı belirtilen kararıyla                    egitim n220 %62 (beklenen %78) z-7.0  test n36 %69 (beklenen %82) z-2.2  gelecek n238 %61 (beklenen %62) z-1.6
+  bozulmasına karar verilmiştir                           egitim n565 %48 (beklenen %60) z-6.9  test n130 %49 (beklenen %58) z-2.5  gelecek n220 %56 (beklenen %75) z-8.6
+  edilmesi üzerine                                        egitim n563 %43 (beklenen %55) z-6.6  test n103 %46 (beklenen %61) z-3.9  gelecek n399 %61 (beklenen %61) z-0.4
+gerekce 7957 2082 {'BOZMA_test': {'n': 758, 'ayni_yon': 0.9920844327176781, 'ters_ve_guclu': 0.0}, 'ONAMA_test': {'n': 377, 'ayni_yon': 0.9973474801061007, 'ters_ve_guclu': 0.0}, 'BOZMA_gelecek': {'n': 460, 'ayni_yon': 0.8673913043478261, 'ters_ve_guclu': 0.02826086956521739}, 'ONAMA_gelecek': {'n': 344, 'ayni_yon': 0.8546511627906976, 'ters_ve_guclu': 0.10465116279069768}}
+
+ gerekce BOZMA 7957
+  inci maddesi gereği                                     egitim n376 %97 (beklenen %54) z19.7  test n89 %96 (beklenen %54) z9.4  gelecek n3 %100 (beklenen %50) z1.7
+  somut olayda                                            egitim n1446 %90 (beklenen %75) z17.8  test n318 %93 (beklenen %78) z8.7  gelecek n409 %88 (beklenen %75) z8.2
+  istemine ilişkindir                                     egitim n1852 %75 (beklenen %64) z17.5  test n390 %77 (beklenen %65) z8.5  gelecek n680 %77 (beklenen %76) z1.6
+  karar verilmesi                                         egitim n2058 %80 (beklenen %67) z16.6  test n442 %79 (beklenen %69) z6.2  gelecek n721 %82 (beklenen %68) z10.9
+  tazminat istemine ilişkindir                            egitim n415 %92 (beklenen %62) z15.7  test n86 %97 (beklenen %61) z8.4  gelecek n80 %80 (beklenen %75) z1.2
+  hal böyle olunca                                        egitim n395 %98 (beklenen %72) z15.2  test n98 %99 (beklenen %72) z8.2  gelecek n64 %100 (beklenen %67) z6.8
+  hüküm kurulması                                         egitim n676 %87 (beklenen %63) z15.2  test n157 %80 (beklenen %64) z5.1  gelecek n281 %85 (beklenen %63) z9.4
+  tebliğname ye aykırı                                    egitim n531 %79 (beklenen %52) z15.0  test n106 %73 (beklenen %52) z5.2  gelecek n303 %76 (beklenen %48) z11.4
+  yazılı şekilde                                          egitim n722 %84 (beklenen %64) z13.7  test n136 %82 (beklenen %68) z4.2  gelecek n267 %84 (beklenen %66) z7.3
+  bentte açıklanan nedenlerle                             egitim n274 %89 (beklenen %56) z13.2  test n72 %94 (beklenen %60) z7.2  gelecek n22 %91 (beklenen %74) z2.5
+  olup olmadığı                                           egitim n821 %90 (beklenen %74) z13.5  test n169 %95 (beklenen %73) z7.9  gelecek n234 %91 (beklenen %75) z7.5
+  verilmesi gerekirken                                    egitim n783 %88 (beklenen %70) z13.2  test n165 %86 (beklenen %72) z5.1  gelecek n246 %88 (beklenen %72) z7.1
+
+ gerekce ONAMA 7957
+  ileri sürülen iddia ve savunmaların                     egitim n694 %13 (beklenen %47) z-24.5  test n148 %11 (beklenen %46) z-11.8  gelecek n494 %16 (beklenen %50) z-21.4
+  yaptırımların doğru biçimde belirlendiği                egitim n301 %4 (beklenen %49) z-18.3  test n66 %2 (beklenen %48) z-8.9  gelecek n120 %6 (beklenen %51) z-11.0
+  tebliğname ye uygun                                     egitim n1126 %33 (beklenen %50) z-18.0  test n253 %38 (beklenen %50) z-6.1  gelecek n563 %29 (beklenen %48) z-12.4
+  kararın dayandığı                                       egitim n1014 %54 (beklenen %70) z-17.5  test n211 %54 (beklenen %70) z-8.7  gelecek n69 %33 (beklenen %61) z-5.7
+  dosya içeriğine                                         egitim n504 %37 (beklenen %59) z-15.9  test n120 %37 (beklenen %58) z-7.6  gelecek n123 %92 (beklenen %79) z4.9
+  eylemin sanık tarafından gerçekleştirildiğinin saptandığı egitim n351 %14 (beklenen %47) z-14.8  test n82 %13 (beklenen %46) z-7.2  gelecek n214 %23 (beklenen %51) z-9.5
+  gerekçe bölümünde açıklanan nedenlerle                  egitim n728 %30 (beklenen %49) z-13.5  test n172 %27 (beklenen %49) z-7.8  gelecek n451 %26 (beklenen %51) z-13.6
+  doğru olarak nitelendirildiği                           egitim n132 %4 (beklenen %54) z-13.3  test n19 %0 (beklenen %57) z-5.6  gelecek n83 %0 (beklenen %51) z-11.6
+  hukuk dairesi                                           egitim n1285 %57 (beklenen %67) z-12.2  test n284 %61 (beklenen %71) z-5.4  gelecek n807 %76 (beklenen %78) z-4.1
+  dosyada bulunan kanıt ve belgelere                      egitim n175 %16 (beklenen %51) z-11.9  test n38 %13 (beklenen %57) z-7.1  gelecek n1 %100 (beklenen %100) z0.0
+  dosyadaki yazılara                                      egitim n1293 %66 (beklenen %75) z-11.7  test n283 %66 (beklenen %73) z-4.0  gelecek n66 %33 (beklenen %53) z-3.7
+  karara karşı                                            egitim n522 %37 (beklenen %57) z-11.1  test n110 %42 (beklenen %62) z-5.4  gelecek n231 %59 (beklenen %61) z-1.6

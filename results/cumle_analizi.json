@@ -1,0 +1,20 @@
+{
+ "tfidf": {
+  "n": 1605,
+  "ortanca_cumle": 6.0,
+  "en_etkili": 0.11344749231603098,
+  "tahmin_donen": 0.2660436137071651,
+  "kelime_en_etkili": 62.77258566978193,
+  "kelime_ortalama": 39.038958276873245,
+  "ortalama": 0.018333332240591423
+ },
+ "berturk": {
+  "n": 100,
+  "ortanca_cumle": 5.0,
+  "en_etkili": 0.21720738530158998,
+  "tahmin_donen": 0.34,
+  "kelime_en_etkili": 54.05,
+  "kelime_ortalama": 36.805605838605835,
+  "ortalama": 0.03942534551622824
+ }
+}
