@@ -14,6 +14,7 @@ toplanan 5.833 yeni karar eklendi (toplam 13.138).
 | Gelecek | 2.402 | 2025–2026 | Yeni kararlarda başarı; eğitimde ve ayar seçiminde kullanılmaz |
 
 Bulgular, yöntem ve sınırlar: [docs/RAPOR.md](docs/RAPOR.md)
+
 Proje sonuç raporu (Word): [docs/Proje_Sonuc_Raporu.docx](docs/Proje_Sonuc_Raporu.docx)
 
 ## Proje ekibi
@@ -24,8 +25,8 @@ Danışman: Dr. Öğr. Üyesi Özkan Aslan
 | Üye | İş paketi |
 |---|---|
 | Defne Günce Taşdemir | Veri, ön işleme ve Türkçe dil işleme |
-| Asya | Modeller, BERT ve açıklanabilirlik (XAI) |
-| İrem | Emsal arama, sunucu ve web arayüzü |
+| Asya İrem Karademir | Modeller, BERT ve açıklanabilirlik (XAI) |
+| İrem Erguvan | Emsal arama, sunucu ve web arayüzü |
 
 > Not: Karar metinleri (`data/`) ve eğitilmiş modeller (`models/`) boyut ve paylaşım nedeniyle depoya eklenmemiştir.
 
