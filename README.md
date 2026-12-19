@@ -148,7 +148,7 @@ python -m venv .venv
 | 2 | `veri_hazirla.py` | Arşiv kararlarını etiketler, temizler, böler (`data/ilk_surum`) |
 | 2b | `veri_birlestir.py` | Site kararlarını ekler, son kümeleri üretir (`data/processed`) |
 | 3 | `egit_tfidf.py` | Kontrol modelleri ve TF-IDF + LR |
-| 4 | Colab eğitimi (aşağıda) | BERTurk ve BERTurk-Legal, iki girdi, 3'er tohum |
+| 4 | Colab eğitimi (`colab/yargitay_bert_egitimi.ipynb`) | BERTurk ve BERTurk-Legal, iki girdi, 3'er tohum |
 | 5 | `karsilastir.py` | Tohum ortalamaları, farkların güven aralıkları, kalibrasyon |
 | 5b | `soz_obegi.py` | Açıklamalarda kullanılan söz öbeği sözlüğünü üretir (yalnızca veri değişirse) |
 | 6 | `analiz.py` | Hata analizi, McNemar testi, açıklamaların sadakat testi |
@@ -163,15 +163,9 @@ python -m venv .venv
 | 10 | `daire_etkisi.py` | Sonucu daireden belli olan kararların etkisi |
 | 11 | `sizinti_deneyi.py` | Gerekçede kalan sonuç ipuçlarının etkisini ölçer |
 
-### Colab'da BERTurk eğitimi
+### BERTurk eğitimi
 
-1. [Google Colab](https://colab.research.google.com)'da **Dosya → Not defteri yükle** ile `colab/yargitay_bert_egitimi.ipynb` dosyasını açın.
-2. **Çalışma zamanı → Çalışma zamanı türünü değiştir → T4 GPU** seçin.
-3. Hücreleri sırayla çalıştırın; istendiğinde `colab/colab_paket.zip` dosyasını seçin.
-4. Bitince Drive'daki `Yargitay/yargitay_sonuc.zip` dosyasını indirip içindeki `models` ve `results` klasörlerini bu klasörün üzerine kopyalayın.
-
-Bağlantı koparsa hücreleri baştan çalıştırmak yeterlidir, biten eğitimler atlanır. Veri veya kod değişirse paketi
-`src/colab_paketle.py` ile yenileyin ve Drive'daki `Yargitay` klasörünü silin.
+Proje bilgisayarında ekran kartı olmadığı için BERTurk ve BERTurk-Legal ince ayarı Google Colab'da (T4 GPU) yapıldı. Eğitimde kullanılan not defteri `colab/yargitay_bert_egitimi.ipynb` dosyasındadır; `colab/emsal_bert.ipynb` ise anlamsal arama vektörlerini ekran kartında hesaplamak için hazırlanmış not defteridir. Eğitilen modeller ve sonuçlar `models/` ve `results/` klasörlerine aktarıldı.
 
 Testler: `.\.venv\Scripts\python.exe -m pytest testler`
 
